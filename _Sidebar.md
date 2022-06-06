@@ -5,6 +5,5 @@
 * [Configuration](https://github.com/project-owner/PeppySpectrum.doc/wiki/Configuration)
 * [Spectrum Anatomy](https://github.com/project-owner/PeppySpectrum.doc/wiki/Spectrum-Anatomy)
 * [Default Spectrums](https://github.com/project-owner/PeppySpectrum.doc/wiki/Default-Spectrums)
-* [Adding Your Own Spectrum](https://github.com/project-owner/PeppySpectrum.doc/wiki/Adding-Your-Own-Spectrum)
 * [Start & Stop](https://github.com/project-owner/PeppySpectrum.doc/wiki/Start-&-Stop)
 * [CPU Usage](https://github.com/project-owner/PeppySpectrum.doc/wiki/CPU-Usage)
