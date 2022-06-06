@@ -9,4 +9,4 @@ The following tasks should be completed in order to create custom spectrum:
 
 ### Choose Types
 
-[<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Spectrum-Anatomy) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/Start-&-Stop)
+[<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Default-Spectrums) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/Start-&-Stop)
