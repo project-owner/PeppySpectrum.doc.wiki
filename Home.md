@@ -4,7 +4,7 @@
 for the [Peppy Player](https://github.com/project-owner/Peppy.doc/wiki). With minor modifications it became a stand-alone application. PeppySpectrum receives volume data from media players (e.g. vlc) via named pipe.
 
 <p align="center">
-[[https://github.com/project-owner/PeppyMeter.doc/blob/master/images/spectrums.png|alt=spectrums]]
+[[https://raw.githubusercontent.com/project-owner/PeppySpectrum.doc/main/images/spectrums.png|alt=spectrums]]
 </p>
 
 ### Key Features
