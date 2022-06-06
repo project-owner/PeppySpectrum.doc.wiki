@@ -22,9 +22,9 @@ aplay -D peppyalsa audio_file.wav
 
 ### Configure PeppySpectrum
 PeppySpectrum functionality can be modified by changing properties in the configuration file - config.txt. 
-This file is located in PeppySpectrum root folder. It has four sections:
+This file is located in PeppySpectrum root folder. It has two sections:
 
-1. **Current**. The properties in this section define the current meter and random meter update interval. Can be modified by user.
+1. **Current**. The properties in this section define the settings common for all spectrums.
 2. **SDL Environment**. These properties define SDL environment variables.
 
 #### Current.
@@ -48,16 +48,50 @@ use.logging = False
 use.test.data =
 ```
 
-The property 'screen.size' defines the meter resolution.
-* small - 320x240 pixels
-* medium - 480x320 pixels
-* large - 800x480 pixels
-* wide - 1280x400 pixels
+* **spectrum** - this property is empty by default. In this case all spectrums defined in the file spectrum.txt will be displayed in the loop. Each individual spectrum can be listed in this property. In this case only listed spectrums will be displayed. For example only two spectrums will be displayed for the following property:
+```
+spectrum = s.1, s.2
+```
 
-If the property **exit.on.touch** is **True** the touch on screen or mouse click will cause exit from the PeppySpectrum.
+* **screen.size** - defines the spectrum resolution.
 
-The properties **screen.width** and **screen.height** can be used to embed PeppySpectrum into larger screens.
+- small - 320x240 pixels
+- medium - 480x320 pixels (default)
+- large - 800x480 pixels
+- wide - 1280x400 pixels
 
-The property **polling.interval** defines how often PeppySpectrum retrieves data from the named pipe. The default value is 33 milliseconds. This is pretty reasonable value and probably should never be changed. It's calculated assuming that the frame rate is 30 fps. There is no sense to get the data more often than each frame is displayed in UI.
+This property is the folder name which keeps the file spectrum.txt and spectrum image files. For example if custom spectrum was defined in folder **my-super-spectrum** then the property should be defined like this:
+```
+spectrum = my-super-spectrum
+```
+* **screen.width** and **screen.height** - these properties define the resolution of the parent container for the spectrum. That allows to embed PeppySpectrum into larger screens.
+* **update.period** - this property defines in seconds the time interval for replacing of one spectrum by another.
+* **max.value** - the property defines the maximum value for the signal coming from the named pipe. This value should be equal to the value defined for the **peppyalsa** configuration.
+* **pipe.name** - defines the ame of the named pipe which serves the data from the **peppyalsa** plugin.
+* **size** - the number of the frequency bands. This value should be equal to the value defined for the **peppyalsa** configuration.
+* **update.ui.interval** - the time interval in seconds which defines how often spectrum reads data from the named pipe.
+* **frame.rate** - the display frame rate
+* **depth** - the color depth
+* **exit.on.touch** - **True** the touch on screen or mouse click will cause exit from the PeppySpectrum.
+* **use.logging** - **True** - the log messages will be saved in the log file **peppyspectrum.log** and printed on console. **False** - no log messages.
+* **use.test.data** - this property can be used for testing purposes. It defines the constant/fixed spectrum data which doesn't change over time. There are three sets of the data **test1**, **test2** and **test3**. Only one should be defined at a time, for example:
+```
+use.test.data = test1
+```
+
+#### SDL Environment.
+
+Here are the default properties in this section:
+```
+[sdl.env]
+framebuffer.device = /dev/fb1
+mouse.device = /dev/input/touchscreen
+mouse.driver = TSLIB
+mouse.enabled = True
+video.driver = dummy
+video.display = :0
+double.buffer = True
+no.frame = False
+```
 
 [<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Installation) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/Spectrum-Anatomy)
