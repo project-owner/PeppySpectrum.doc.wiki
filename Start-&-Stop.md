@@ -12,4 +12,4 @@ If everything is OK you should be able to see UI with the animated meter reflect
 
 To stop the PeppySpectrum either press Ctrl-C on the keyboard or close the window where program is running.
 
-[<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Adding-Your-Own-Spectrum) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/CPU-Usage)
+[<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Default-Spectrums) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/CPU-Usage)
