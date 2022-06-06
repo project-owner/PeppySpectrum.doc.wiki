@@ -180,4 +180,4 @@ steps = 36
 [[https://raw.githubusercontent.com/project-owner/PeppySpectrum.doc/main/images/s.6.png|alt=s.6]]
 </p>
 
-[<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Spectrum-Anatomy) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/Adding-Your-Own-Spectrum)
+[<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Spectrum-Anatomy) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/Start-&-Stop)
