@@ -26,8 +26,8 @@ reflection.filename = reflection-1.png
 reflection.gap = 0
 steps = 12
 ```
-<p align="center">
-[[https://github.com/project-owner/PeppySpectrum.doc/blob/master/images/s.1.png|alt=s.1]]
+<p align="left">
+[[https://raw.githubusercontent.com/project-owner/PeppySpectrum.doc/main/images/s.1.png|alt=s.1]]
 </p>
 
 [<<Previous](https://github.com/project-owner/PeppySpectrum.doc/wiki/Spectrum-Anatomy) | [Next>>](https://github.com/project-owner/PeppySpectrum.doc/wiki/Adding-Your-Own-Spectrum)
