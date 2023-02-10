@@ -12,7 +12,7 @@ Here are the key features of the program:
 - Written in Python.
 - Pygame and Pillow libraries have been leveraged for the UI purposes.
 - UI is available in four resolutions 320x240, 480x320, 800x480, 1280x400 pixels.
-- Allows to add your own meters in custom resolution.
+- Allows to add your own analyzers in custom resolution.
 - The input for the program is the data from the named pipe. That signal should be provided by the [peppyalsa](https://github.com/project-owner/peppyalsa.doc/wiki) plugin.
 - Open-source. All source files are available on [Github](https://github.com/project-owner/PeppySpectrum).
 - The fixed data is available for the testing and tuning purposes.
