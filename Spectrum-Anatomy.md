@@ -1,4 +1,4 @@
-Each spectrum consists of the background, frequency bands/bars and optionally the reflections. The following image shows how all these components create the final spectrum.
+Each spectrum consists of the background, frequency bands/bars and optionally the reflections and toppings. The following image shows how all these components create the final spectrum.
 
 <p align="center">
 [[https://raw.githubusercontent.com/project-owner/PeppySpectrum.doc/main/images/layers.png|alt=layers]]
