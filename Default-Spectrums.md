@@ -24,6 +24,9 @@ reflection.color =
 reflection.gradient =
 reflection.filename = reflection-1.png
 reflection.gap = 0
+topping.height = 1
+topping.step = 3
+fgr.filename =
 steps = 12
 ```
 <p align="left">
@@ -54,6 +57,9 @@ reflection.color =
 reflection.gradient =
 reflection.filename = reflection-2.png
 reflection.gap = 0
+topping.height = 1
+topping.step = 3
+fgr.filename =
 steps = 12
 ```
 <p align="left">
@@ -84,6 +90,9 @@ reflection.color =
 reflection.gradient =
 reflection.filename = reflection-3.png
 reflection.gap = 0
+topping.height = 1
+topping.step = 2
+fgr.filename =
 steps = 12
 ```
 <p align="left">
@@ -114,6 +123,9 @@ reflection.color =
 reflection.gradient = (0, 0, 0, 0), (0, 0, 0, 100)
 reflection.filename =
 reflection.gap = 0
+topping.height = 1
+topping.step = 2
+fgr.filename =
 steps = 12
 ```
 <p align="left">
@@ -144,6 +156,9 @@ reflection.color =
 reflection.gradient =
 reflection.filename =
 reflection.gap = 0
+topping.height =
+topping.step =
+fgr.filename =
 steps = 36
 ```
 <p align="left">
@@ -174,6 +189,9 @@ reflection.color =
 reflection.gradient =
 reflection.filename =
 reflection.gap = 0
+topping.height =
+topping.step =
+fgr.filename =
 steps = 36
 ```
 <p align="left">
