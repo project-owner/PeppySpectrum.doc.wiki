@@ -27,6 +27,9 @@ reflection.color =
 reflection.gradient =
 reflection.filename = reflection-1.png
 reflection.gap = 0
+topping.height = 1
+topping.step = 3
+fgr.filename =
 steps = 12
 ```
 * **s.1** - the spectrum name. This is arbitrary user-defined string. It should be unique in this file.
@@ -42,6 +45,9 @@ The following image shows the meaning of some coordinate and dimensional propert
 * **bar.width/bar.height** - define in pixels the size of the frequency band.
 * **bar.gap** - this property defines the gap between frequency bands.
 * **reflection.gap** - defines in pixels the gap between frequency bands and reflections
+* **topping.height** - the height of the bar topping
+* **topping.step** - the step of the bar topping
+* **fgr.filename** - foreground image filename
 * **steps** - the number of steps in the frequency band used to display value.
 
 There are four background types:
