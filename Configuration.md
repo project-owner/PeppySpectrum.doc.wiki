@@ -33,9 +33,7 @@ Here are the default properties in the current section:
 ```
 [current]
 spectrum =
-screen.size = medium
-screen.width = 480
-screen.height = 320
+spectrum.folder = 480x320
 update.period = 10
 max.value = 100
 pipe.name = /home/pi/myfifosa
@@ -53,18 +51,7 @@ use.test.data =
 spectrum = s.1, s.2
 ```
 
-* **screen.size** - defines the spectrum resolution.
-
-- small - 320x240 pixels
-- medium - 480x320 pixels (default)
-- large - 800x480 pixels
-- wide - 1280x400 pixels
-
-This property is the folder name which keeps the file spectrum.txt and spectrum image files. For example if custom spectrum was defined in folder **my-super-spectrum** then the property should be defined like this:
-```
-spectrum = my-super-spectrum
-```
-* **screen.width** and **screen.height** - these properties define the resolution of the parent container for the spectrum. That allows to embed PeppySpectrum into larger screens.
+* **spectrum.folder** - this property is the folder name which keeps the file spectrum.txt and spectrum image files for specific resolution.
 * **update.period** - this property defines in seconds the time interval for replacing of one spectrum by another.
 * **max.value** - the property defines the maximum value for the signal coming from the named pipe. This value should be equal to the value defined for the **peppyalsa** configuration.
 * **pipe.name** - defines the ame of the named pipe which serves the data from the **peppyalsa** plugin.
